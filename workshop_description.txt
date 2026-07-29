@@ -1,0 +1,6 @@
+Server-side Abigail enhancement for Don't Starve Together.
+
+- 2x attack range and attack speed
+- 2x movement speed, natural regeneration, target range, and light radius
+- Supports Lunar Elixir Gestalt form without reverting boosted combat stats
+- Clients do not need to install the mod
