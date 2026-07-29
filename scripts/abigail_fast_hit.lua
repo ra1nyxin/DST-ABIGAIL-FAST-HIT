@@ -75,7 +75,7 @@ local function WrapFormSetters(inst)
     end
 end
 
-_G.AddPrefabPostInit("abigail", function(inst)
+AddPrefabPostInit("abigail", function(inst)
     if not _G.TheWorld.ismastersim then
         return
     end

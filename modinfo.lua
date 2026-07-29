@@ -8,7 +8,7 @@ description = [[
 - 月亮灵药及形态切换后会立即重新应用强化数值，不会回退到原版。
 ]]
 author = "ra1nyxin"
-version = "0.1.1"
+version = "0.1.2"
 
 forumthread = ""
 api_version = 10
