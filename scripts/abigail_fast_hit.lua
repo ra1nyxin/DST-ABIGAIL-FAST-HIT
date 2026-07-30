@@ -9,6 +9,7 @@ local GESTALT_ATTACK_PERIOD = 1.5
 local NATURAL_REGEN_BONUS = 1
 local NATURAL_REGEN_PERIOD = 1
 local SPEED_MULTIPLIER = 2
+local VISUAL_SCALE = 0.5
 
 local SPEED_KEY = "dst_abigail_fast_hit_speed"
 local REGEN_KEY = "dst_abigail_fast_hit_regen"
@@ -81,6 +82,7 @@ AddPrefabPostInit("abigail", function(inst)
     end
 
     WrapFormSetters(inst)
+    inst.Transform:SetScale(VISUAL_SCALE, VISUAL_SCALE, VISUAL_SCALE)
 
     local locomotor = inst.components.locomotor
     if locomotor ~= nil then
